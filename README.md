@@ -122,6 +122,7 @@
 | [Pi-Pico-NiceRF-LR2021](https://github.com/jlpoltrack/Pi-Pico-NiceRF-LR2021) | RP2040 | LR2021 |
 | [Modular Mesh Maker](https://posiwid.net/projects/modular-mesh-maker/) | nRF52840 | E22(P) OR LR1121 |
 | [Ebytetastic](https://github.com/Sobollion/Ebytastic) | nRF52840 | ✅ |
+| [MeshTouch](https://github.com/bender65816/meshtouch) | nRF52840 | Wio-LR2021 |
 | | **Not necessarily Meshtastic but still cool!** | |
 | [Tanmatsu](https://nicolaielectronics.nl/tanmatsu/) | ESP32-P4 | 🚫 |
 | [Walkie-Textie](https://github.com/technoblogy/walkie-textie) | ATtiny814 | 🚫 |
