@@ -100,7 +100,15 @@
 | [DoubleHat](https://github.com/jessm33/Mesh-Hardware/tree/main/DoubleHat) | Linux SBC (Raspi HAT) | E22P OR LR2021 |
 | [NiceFox](https://github.com/jessm33/Mesh-Hardware/tree/main/NiceFox) | Linux SBC (LuckFox Ultras) | LR2021 |
 | [1.25m SX1261 mikroBUS Module](https://github.com/jessm33/Mesh-Hardware/tree/main/1.25%20Meter%20SX1262%20Module) | mikroBUS | 🚫 |
-| [lr2021_1w_nrf](https://github.com/jessm33/Mesh-Hardware/tree/main/lr2021_1w_nrf) | nRF52840 |  ✅ |
+| [lr2021_1w_nrf](https://github.com/jessm33/Mesh-Hardware/tree/main/lr2021_1w_nrf) | nRF52840 | ✅ |
+| | **[cvaldess's designs](https://github.com/cvaldess)** | |
+| [Pico2_W5500_E22](https://github.com/cvaldess/Pico2_W5500_E22) | RP2035 | ✅ |
+| [Wiznet_5500_EVB_Pico2_E22P](https://github.com/cvaldess/Wiznet_5500_EVB_Pico2_E22P) | RP2035 | E22P |
+| [w5500_evb_pico2_LoRa2021F33-2G4](https://github.com/cvaldess/w5500_evb_pico2_LoRa2021F33-2G4) | RP2035 | ✅ |
+| [usb_ch341_e22p](https://github.com/cvaldess/usb_ch341_e22p) | USB to SPI | ✅ |
+| [LM20MeshNode](https://github.com/cvaldess/LM20MeshNode) | nRF54LM20A | SX1262 |
+| [LM20MeshNodeV2](https://github.com/cvaldess/LM20MeshNodeV2) | nRF54LM20A | SX1262 |
+| [PocketNode5412](https://github.com/cvaldess/PocketNode5412) | nRF54LM20B | LR2012 |
 | | **Misc Projects** | |
 | [Project Hydra](https://github.com/Hydra-Designs/project-hydra-meshtastic-pcb) | ESP32-WROOM-32U | ✅ |
 | [xiao-ble](https://github.com/andrew-moroz/xiao-ble-pcb) | nRF52840 | ✅ |
@@ -123,7 +131,6 @@
 | [Modular Mesh Maker](https://posiwid.net/projects/modular-mesh-maker/) | nRF52840 | E22(P) OR LR1121 |
 | [Ebytetastic](https://github.com/Sobollion/Ebytastic) | nRF52840 | ✅ |
 | [MeshTouch](https://github.com/bender65816/meshtouch) | nRF52840 | Wio-LR2021 |
-| [PocketNode5412](https://github.com/cvaldess/PocketNode5412) | nRF54LM20B | LR2012 |
 | | **Not necessarily Meshtastic but still cool!** | |
 | [Tanmatsu](https://nicolaielectronics.nl/tanmatsu/) | ESP32-P4 | 🚫 |
 | [Walkie-Textie](https://github.com/technoblogy/walkie-textie) | ATtiny814 | 🚫 |
