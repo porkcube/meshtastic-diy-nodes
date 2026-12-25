@@ -60,6 +60,7 @@
 | [Nexio](https://github.com/valzzu/meshtastic-pcbs/tree/main/Nexio) | Linux SBC (Luckfox Lyra) | 🚫 |
 | [PiTastic](https://github.com/valzzu/meshtastic-pcbs/tree/main/PiTastic) | Linux SBC (Raspi HAT) | E22P-900M30S |
 | [FrameTastic](https://github.com/valzzu/meshtastic-pcbs/tree/main/FrameTastic) | USB to SPI | 🚫 |
+| [KeiMesh](https://github.com/valzzu/meshtastic-pcbs/tree/main/KeiMesh) | nRF52840 | LR1262 |
 | | [fire219's designs](https://github.com/fire219) | |
 | [Spearmintastic](https://github.com/fire219/spearmintastic) | nRF52840 | 🚫 |
 | [BabelFox](https://github.com/fire219/babelfox) | Linux SBC (Luckfox Lyra) | ✅ |
